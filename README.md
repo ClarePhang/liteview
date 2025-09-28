@@ -1,23 +1,44 @@
 # liteview
 
 #### 介绍
-A web browser running on a domestic operating system
+LiteView是一个面向国产架构和操作系统的浏览器，采用中科院软件所研发自主可控的浏览器内核Livi，具备资源占用低、渲染性能强、可快速移植等特性。
 
-#### 软件架构
-软件架构说明
+Livi浏览器内核是一个在chromium基础上进行精简的浏览器内核软件，将精简的重心放在网页的排版和渲染方面，将与此无关的内容都精简掉，因而Livi浏览器内核比较小，采用纯C接口调用，适合运行在计算资源比较有限的机器中，用来显示网页等。目前Livi浏览器内核支持运行在Linux操作系统中，包括openEuler、麒麟和Ubuntu等。
 
 
 #### 安装教程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+###### 依赖安装
+```shell
+sudo yum install make
+sudo yum install automake
+sudo yum install gcc
+sudo yum install gcc-c++
+sudo yum install kernel-devel
 
-#### 使用说明
+sudo yum install cmake
+sudo yum install libev-devel
+sudo yum install openssl-devel
+sudo yum install gtk3-devel
+sudo yum install sqlite-devel
+```
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+###### 编译步骤
+```shell
+cd /path/to/source
+mkdir build
+cd build
+cmake ..
+cd ..
+make -C build
+./release.sh
+```
+
+###### 运行
+```shell
+./livi-browser/liteview
+```
+
 
 #### 参与贡献
 
